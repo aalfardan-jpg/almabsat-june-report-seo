@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التقرير الشهري — يونيو 2026 | تحسين محركات البحث لموقع المبسط</title>
+<meta name="description" content="التقرير الشهري لتحسين محركات البحث (SEO) لموقع المبسط — يونيو 2026. أعمال المحتوى، الأرشفة، الباك لينك، أداء الموقع، ونتائج الظهور في جوجل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --indigo-900:#192544;
+    --indigo-700:#2f457d;
+    --indigo-600:#415faa;
+    --indigo-500:#637cb9;
+    --indigo-200:#cad2e7;
+    --indigo-100:#e8ecf5;
+    --indigo-50:#f7f9fc;
+    --gold-600:#8c6d47;
+    --gold-500:#c4965a;
+    --gold-300:#d9bb94;
+    --gold-100:#f2e8db;
+    --ink:#181233;
+    --ink-soft:#514b73;
+    --paper:#fbfaff;
+    --white:#ffffff;
+    --line:#e6e2f7;
+    --good:#1f9d7c;
+    --shadow: 0 20px 50px -25px rgba(24,16,72,.35);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans Arabic','Tajawal',sans-serif;
+    font-size:16px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Tajawal',sans-serif;
+    margin:0;
+    color:var(--indigo-900);
+  }
+  p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  .num{font-family:'IBM Plex Sans','Tajawal',sans-serif;font-variant-numeric: tabular-nums;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  section{padding:96px 0;}
+  @media (max-width:720px){
+    section{padding:64px 0;}
+    .wrap{padding:0 20px;}
+  }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1; transform:none; transition:none;}
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,250,255,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .wrap{display:flex; align-items:center; justify-content:space-between; height:72px;}
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand .logo-mark{height:24px; width:auto; color:var(--indigo-600);}
+  .brand-txt{font-family:'Tajawal',sans-serif; font-weight:800; font-size:15px; color:var(--indigo-900);}
+  .brand-sep{color:var(--indigo-200); font-size:13px;}
+  .topbar-meta{font-size:13px; color:var(--ink-soft); display:flex; align-items:center; gap:16px;}
+  .badge-month{
+    background:var(--indigo-900); color:#fff; font-weight:700; font-size:12.5px;
+    padding:6px 14px; border-radius:100px; letter-spacing:.3px;
+  }
+  .topbar-links{display:none;}
+  @media (min-width:860px){
+    .topbar-links{display:flex; gap:26px; font-size:14px; font-weight:500; color:var(--ink-soft);}
+    .topbar-links a:hover{color:var(--indigo-600);}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; overflow:hidden;
+    background:radial-gradient(1200px 700px at 78% -10%, #7e93c9 0%, var(--indigo-600) 46%, var(--indigo-900) 100%);
+    color:#fff;
+    padding:120px 0 96px;
+  }
+  .hero .dotgrid{
+    position:absolute; inset:0; opacity:.18; pointer-events:none;
+    background-image:radial-gradient(#fff 1.4px, transparent 1.4px);
+    background-size:26px 26px;
+    mask-image:radial-gradient(700px 480px at 75% 10%, #000 20%, transparent 72%);
+  }
+  .hero-blob{
+    position:absolute; width:640px; height:640px; border-radius:50%;
+    background:radial-gradient(circle at 35% 35%, rgba(242,169,59,.55), rgba(242,169,59,0) 65%);
+    top:-220px; left:-160px; pointer-events:none;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:13.5px; font-weight:700; color:var(--gold-300);
+    letter-spacing:.3px; margin-bottom:22px;
+  }
+  .eyebrow .dot3{display:inline-flex; gap:3px;}
+  .eyebrow .dot3 span{width:5px; height:5px; border-radius:50%; background:var(--gold-500); display:block;}
+  .eyebrow .dot3 span:nth-child(2){background:var(--indigo-200);}
+  .hero h1{
+    font-size:56px; font-weight:900; line-height:1.12; color:#fff;
+    max-width:820px;
+  }
+  .hero h1 em{
+    font-style:normal; color:var(--gold-400,#c4965a);
+    background:linear-gradient(180deg, transparent 62%, rgba(242,169,59,.4) 62%);
+  }
+  @media (max-width:720px){ .hero h1{font-size:36px;} }
+  .hero-sub{
+    margin-top:22px; max-width:620px; font-size:18px; color:var(--indigo-100); line-height:1.8;
+  }
+  .hero-meta-row{
+    display:flex; flex-wrap:wrap; gap:14px; margin-top:40px;
+  }
+  .pill{
+    display:flex; align-items:center; gap:10px;
+    background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16);
+    padding:12px 18px; border-radius:14px; font-size:14px; color:#fff;
+  }
+  .pill b{font-family:'IBM Plex Sans'; font-size:16px; color:var(--gold-300);}
+
+  .hero-stats{
+    margin-top:64px;
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:rgba(255,255,255,.14);
+    border-radius:20px; overflow:hidden;
+    border:1px solid rgba(255,255,255,.14);
+  }
+  @media (max-width:860px){ .hero-stats{grid-template-columns:repeat(2,1fr);} }
+  .hstat{
+    background:rgba(255,255,255,.045);
+    padding:26px 22px;
+  }
+  .hstat .v{font-size:32px; font-weight:700; color:#fff; font-family:'IBM Plex Sans';}
+  .hstat .l{font-size:13px; color:var(--indigo-100); margin-top:6px;}
+  .hstat .t{font-size:12px; color:var(--gold-300); margin-top:8px; font-weight:600;}
+
+  /* ---------- Section heading pattern ---------- */
+  .s-head{max-width:680px; margin-bottom:52px;}
+  .s-kicker{
+    display:flex; align-items:center; gap:10px;
+    font-size:13px; font-weight:700; color:var(--indigo-600);
+    text-transform:uppercase; letter-spacing:.6px; margin-bottom:14px;
+  }
+  .s-kicker .dot3{display:inline-flex; gap:3px;}
+  .s-kicker .dot3 span{width:6px; height:6px; border-radius:50%; background:var(--gold-500);}
+  .s-kicker .dot3 span:nth-child(2){background:var(--indigo-500);}
+  .s-kicker .dot3 span:nth-child(3){background:var(--indigo-200);}
+  .s-head h2{font-size:34px; font-weight:800; line-height:1.3;}
+  .s-head p{margin-top:14px; color:var(--ink-soft); font-size:16px;}
+
+  /* ---------- overview nav cards ---------- */
+  .ov-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
+  @media (max-width:940px){ .ov-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:560px){ .ov-grid{grid-template-columns:1fr;} }
+  .ov-card{
+    background:var(--white); border:1px solid var(--line); border-radius:18px;
+    padding:26px 22px; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    display:block;
+  }
+  .ov-card:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:transparent;}
+  .ov-card .ico{
+    width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+    background:var(--indigo-100); color:var(--indigo-600); margin-bottom:16px;
+  }
+  .ov-card h3{font-size:16.5px; font-weight:700; margin-bottom:6px;}
+  .ov-card p{font-size:13.5px; color:var(--ink-soft);}
+
+  /* ---------- checklist ---------- */
+  .task-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
+  @media (max-width:760px){ .task-grid{grid-template-columns:1fr;} }
+  .task{
+    display:flex; gap:14px; align-items:flex-start;
+    background:var(--white); border:1px solid var(--line); border-radius:14px; padding:18px 18px;
+  }
+  .task .chk{
+    flex:none; width:26px; height:26px; border-radius:8px; margin-top:2px;
+    background:var(--indigo-900); display:flex; align-items:center; justify-content:center;
+  }
+  .task .chk svg{width:14px; height:14px;}
+  .task p{font-size:14.5px; color:var(--ink); line-height:1.65;}
+
+  /* ---------- content subsections ---------- */
+  .split{
+    display:grid; grid-template-columns:1.1fr .9fr; gap:44px; align-items:center;
+  }
+  @media (max-width:900px){ .split{grid-template-columns:1fr;} }
+  .split.rev{grid-template-columns:.9fr 1.1fr;}
+  @media (max-width:900px){ .split.rev{grid-template-columns:1fr;} }
+
+  .stat-block{
+    background:var(--indigo-900); color:#fff; border-radius:22px; padding:34px 30px;
+    position:relative; overflow:hidden;
+  }
+  .stat-block .glow{position:absolute; width:260px; height:260px; border-radius:50%;
+    background:radial-gradient(circle, rgba(242,169,59,.35), transparent 70%); top:-90px; left:-70px;}
+  .stat-block .big{font-size:52px; font-weight:800; font-family:'IBM Plex Sans'; color:var(--gold-300); position:relative;}
+  .stat-block .cap{font-size:14.5px; color:var(--indigo-100); margin-top:6px; position:relative;}
+
+  .chip-list{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px;}
+  .chip{
+    font-size:13px; padding:8px 14px; border-radius:100px; background:var(--indigo-100); color:var(--indigo-700); font-weight:600;
+  }
+
+  .card-plain{background:var(--white); border:1px solid var(--line); border-radius:18px; padding:28px;}
+  .feat-list{display:flex; flex-direction:column; gap:14px; margin-top:18px;}
+  .feat-list li{display:flex; gap:12px; align-items:flex-start; font-size:14.5px; color:var(--ink);}
+  .feat-list .b{
+    flex:none; width:8px; height:8px; border-radius:50%; margin-top:8px; background:var(--gold-500);
+  }
+  .link-cta{
+    display:inline-flex; align-items:center; gap:8px; margin-top:22px;
+    font-weight:700; font-size:14.5px; color:var(--indigo-600);
+    border-bottom:2px solid var(--indigo-200); padding-bottom:3px;
+  }
+  .link-cta:hover{color:var(--gold-600); border-color:var(--gold-300);}
+
+  /* ---------- archiving chart ---------- */
+  .chart-card{background:var(--white); border:1px solid var(--line); border-radius:20px; padding:30px;}
+  .chart-top{display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:26px; flex-wrap:wrap; gap:16px;}
+  .chart-top .v{font-size:44px; font-weight:800; color:var(--indigo-900); font-family:'IBM Plex Sans';}
+  .chart-top .l{font-size:13.5px; color:var(--ink-soft); margin-top:4px;}
+  .bars{display:flex; align-items:flex-end; gap:6px; height:180px; padding:0 4px;}
+  .bars .b{
+    flex:1; background:linear-gradient(180deg, var(--gold-500), var(--indigo-600));
+    border-radius:5px 5px 0 0; min-width:4px;
+    transform:scaleY(0); transform-origin:bottom; transition:transform .9s cubic-bezier(.2,.8,.2,1);
+  }
+  .bars.in .b{transform:scaleY(1);}
+  .chart-axis{display:flex; justify-content:space-between; margin-top:10px; font-size:11.5px; color:var(--ink-soft);}
+
+  /* ---------- keyword impressions ---------- */
+  .kw-row{
+    display:grid; grid-template-columns:1fr 200px 70px; align-items:center; gap:14px;
+    padding:11px 0; border-bottom:1px solid var(--line);
+  }
+  .kw-row:last-child{border-bottom:none;}
+  @media (max-width:620px){ .kw-row{grid-template-columns:1fr 110px 46px; gap:8px;} }
+  .kw-name{font-size:14px; color:var(--ink); direction:ltr; text-align:right; unicode-bidi:plaintext;}
+  .kw-bar-track{background:var(--indigo-100); border-radius:100px; height:10px; overflow:hidden;}
+  .kw-bar-fill{height:100%; border-radius:100px; background:linear-gradient(90deg, var(--indigo-500), var(--gold-500)); width:0%; transition:width 1s ease;}
+  .kw-val{font-size:13px; font-weight:700; color:var(--indigo-700); font-family:'IBM Plex Sans'; text-align:left;}
+
+  /* ---------- section divider ---------- */
+  .divider{
+    background:var(--indigo-900); color:#fff; position:relative; overflow:hidden;
+    padding:70px 0;
+  }
+  .divider .wrap{display:flex; align-items:center; gap:22px; flex-wrap:wrap; justify-content:space-between;}
+  .divider h2{color:#fff; font-size:30px; font-weight:800;}
+  .divider .en{color:var(--gold-300); font-size:13.5px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:8px; display:block;}
+  .divider-idx{font-family:'IBM Plex Sans'; font-size:70px; font-weight:800; color:rgba(255,255,255,.08);}
+
+  /* ---------- perf cards ---------- */
+  .perf-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px;}
+  @media (max-width:900px){ .perf-grid{grid-template-columns:repeat(2,1fr);} }
+  .perf-card{
+    background:var(--white); border:1px solid var(--line); border-radius:18px; padding:26px 22px;
+  }
+  .perf-card .v{font-size:34px; font-weight:800; color:var(--indigo-900); font-family:'IBM Plex Sans';}
+  .perf-card .l{font-size:13.5px; color:var(--ink-soft); margin-top:6px;}
+  .perf-source{
+    display:inline-flex; align-items:center; gap:8px; margin-top:16px; font-size:12px; font-weight:700;
+    color:var(--indigo-600); background:var(--indigo-100); padding:6px 12px; border-radius:100px;
+  }
+
+  .ga-table{width:100%; border-collapse:collapse; margin-top:6px;}
+  .ga-table th, .ga-table td{
+    padding:13px 10px; text-align:center; font-size:13.5px; border-bottom:1px solid var(--line);
+  }
+  .ga-table th{color:var(--ink-soft); font-weight:600; font-size:12.5px;}
+  .ga-table td:first-child, .ga-table th:first-child{text-align:right; font-weight:700; color:var(--indigo-900);}
+  .ga-table tbody tr:last-child td{border-bottom:none;}
+  .ga-table .tag{font-size:11px; background:var(--gold-100); color:var(--gold-600); padding:3px 9px; border-radius:100px; font-weight:700;}
+  .table-scroll{overflow-x:auto;}
+
+  /* ---------- rank gauges ---------- */
+  .rank-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media (max-width:900px){ .rank-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:560px){ .rank-grid{grid-template-columns:1fr;} }
+  .rank-card{
+    background:var(--white); border:1px solid var(--line); border-radius:20px; padding:26px 22px;
+    display:flex; flex-direction:column; align-items:center; text-align:center; gap:16px;
+  }
+  .rank-card .kw{font-size:14.5px; font-weight:700; color:var(--indigo-900); min-height:44px; display:flex; align-items:center;}
+  .gauge{position:relative; width:128px; height:128px;}
+  .gauge svg{transform:rotate(-90deg);}
+  .gauge .center{
+    position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+  .gauge .num{font-size:30px; font-weight:800; color:var(--indigo-900); line-height:1;}
+  .gauge .hash{font-size:12px; color:var(--gold-600); font-weight:700;}
+  .rank-badge{font-size:12px; font-weight:700; padding:5px 12px; border-radius:100px;}
+  .rank-badge.top{background:#e4f7f1; color:var(--good);}
+  .rank-badge.mid{background:var(--gold-100); color:var(--gold-600);}
+
+  /* ---------- strategy roadmap ---------- */
+  .road{position:relative; padding-inline-start:0;}
+  .road-list{display:flex; flex-direction:column;}
+  .road-item{
+    display:grid; grid-template-columns:56px 1fr; gap:20px; padding:22px 0; position:relative;
+  }
+  .road-item::before{
+    content:""; position:absolute; right:27px; top:56px; bottom:-6px; width:2px;
+    background:var(--indigo-200);
+  }
+  .road-item:last-child::before{display:none;}
+  .road-num{
+    width:56px; height:56px; border-radius:16px; background:var(--indigo-900); color:var(--gold-300);
+    display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Sans'; font-weight:800; font-size:18px;
+    flex:none; position:relative; z-index:1;
+  }
+  .road-body h4{font-size:16px; font-weight:700; margin-bottom:6px;}
+  .road-body p{font-size:14px; color:var(--ink-soft);}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--indigo-900); color:var(--indigo-100); padding:64px 0 34px;}
+  .foot-top{display:flex; justify-content:space-between; gap:30px; flex-wrap:wrap; padding-bottom:36px; border-bottom:1px solid rgba(255,255,255,.12);}
+  .foot-brand{display:flex; align-items:center; gap:12px;}
+  .foot-brand .logo-mark{height:26px; width:auto; color:#fff;}
+  .foot-brand-txt{font-family:'Tajawal'; font-weight:800; color:#fff; font-size:16px;}
+  .foot-note{font-size:13.5px; color:var(--indigo-200); max-width:420px; margin-top:14px; line-height:1.8;}
+  .foot-links{display:flex; gap:56px; flex-wrap:wrap;}
+  .foot-col h5{font-size:13px; color:var(--gold-300); font-weight:700; margin-bottom:14px; text-transform:uppercase; letter-spacing:.4px;}
+  .foot-col a, .foot-col span{display:block; font-size:14px; color:var(--indigo-100); margin-bottom:10px;}
+  .foot-col a:hover{color:var(--gold-300);}
+  .foot-bottom{display:flex; justify-content:space-between; padding-top:26px; font-size:12.5px; color:var(--indigo-200); flex-wrap:wrap; gap:10px;}
+
+  ::selection{background:var(--gold-300); color:var(--indigo-900);}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="logo-mark" viewBox="0 0 834 417" xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/"><g transform="matrix(2.083333,0,0,2.083333,0,0)"><rect id="Artboard1" x="0" y="0" width="400" height="200" style="fill:none;"/><g id="Artboard11" serif:id="Artboard1"><g transform="matrix(2.030652,0,0,2.030652,142.767863,92.443463)"><path d="M0,-0.947l-3.121,0.011c-1.297,0.004 -2.455,-1.379 -2.502,-3.037l-0.146,-5.105c-0.049,-1.73 1.154,-2.813 2.511,-2.329l3.112,1.11c1.003,0.358 1.771,1.591 1.817,2.892l0.141,3.942c0.05,1.402 -0.735,2.512 -1.812,2.516m0.499,11.156l-2.792,1.239c-1.425,0.633 -2.907,-0.617 -2.962,-2.566l-0.132,-4.619c-0.045,-1.548 0.872,-2.817 2.07,-2.915l2.855,-0.234c1.19,-0.097 2.224,1.153 2.279,2.712l0.127,3.582c0.044,1.246 -0.543,2.401 -1.445,2.801m-10.118,3.612l-8.12,3.404c-2.143,0.897 -4.312,-0.501 -4.343,-2.904l-0.102,-8.028c-0.024,-1.919 1.406,-3.517 3.209,-3.664l8.253,-0.675c1.571,-0.129 2.904,1.285 2.951,3.071l0.143,5.444c0.038,1.455 -0.773,2.841 -1.991,3.352m-18.167,-18.618l-0.13,-17.407l17.404,6.855c1.295,0.51 2.255,1.951 2.294,3.407l0.214,8.125c0.042,1.616 -1.023,2.901 -2.461,2.906l-13.244,0.045c-2.169,0.008 -4.061,-1.78 -4.077,-3.931m-6.648,-26.896l-0.295,-0.091l-22.74,13.228l0.347,30.69c0.035,3.557 1.952,6.829 5.037,8.597l17.634,10.106l0.272,-0.084l41.854,-13.013l0,-36.482l-42.109,-12.951Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,200.951724,115.80997)"><path d="M0,3.926c-0.374,0.156 -0.955,0.233 -1.746,0.233l-0.821,0c0.266,-0.528 0.589,-0.947 0.972,-1.256c0.381,-0.311 0.79,-0.466 1.223,-0.466c0.158,0 0.3,0.024 0.424,0.072c0.124,0.047 0.222,0.108 0.295,0.183c0.071,0.077 0.126,0.157 0.161,0.244c0.035,0.086 0.054,0.175 0.054,0.265c0,0.328 -0.188,0.57 -0.562,0.725m9.866,-2.007c0.082,0.561 0.124,0.997 0.124,1.31c0,0.331 -0.064,0.569 -0.194,0.713c-0.128,0.144 -0.36,0.216 -0.692,0.217c-0.289,-0.001 -0.503,-0.068 -0.638,-0.202c-0.137,-0.135 -0.205,-0.346 -0.205,-0.632l0,-0.642l-0.507,0l0,0.642c0,0.286 -0.057,0.508 -0.169,0.665c-0.112,0.158 -0.272,0.237 -0.478,0.237c-0.194,0 -0.352,-0.076 -0.474,-0.228c-0.121,-0.151 -0.183,-0.376 -0.183,-0.674l-0.007,-0.387l-0.507,0l0.007,0.387c0,0.3 -0.06,0.526 -0.177,0.676c-0.119,0.151 -0.278,0.226 -0.476,0.226c-0.246,0 -0.428,-0.074 -0.545,-0.22c-0.117,-0.147 -0.176,-0.374 -0.176,-0.682l-0.007,-0.387l-0.511,0l0.006,0.387c0,0.281 -0.07,0.491 -0.212,0.628c-0.143,0.137 -0.345,0.206 -0.607,0.206l-0.777,0l-0.001,0.001l0,-0.001l-0.774,0c-0.381,0 -0.654,-0.079 -0.819,-0.238c0.135,-0.189 0.202,-0.43 0.202,-0.72c0,-0.138 -0.018,-0.27 -0.052,-0.398c-0.034,-0.128 -0.089,-0.25 -0.165,-0.366c-0.076,-0.116 -0.167,-0.217 -0.275,-0.305c-0.108,-0.088 -0.239,-0.157 -0.396,-0.208c-0.156,-0.05 -0.328,-0.077 -0.514,-0.077c-0.718,0 -1.367,0.346 -1.949,1.034l0,-3.76l-0.511,0l0,4.509c-0.079,0.138 -0.16,0.313 -0.246,0.529l-0.713,0l0,0.582l1.86,0c1.115,0 1.907,-0.15 2.378,-0.451c0.25,0.3 0.6,0.45 1.051,0.451l1.556,0c0.319,0 0.569,-0.056 0.748,-0.168c0.18,-0.113 0.296,-0.287 0.348,-0.524c0.055,0.241 0.171,0.428 0.348,0.559c0.178,0.131 0.403,0.197 0.678,0.197c0.493,0 0.779,-0.246 0.859,-0.739c0.057,0.232 0.171,0.413 0.341,0.544c0.17,0.13 0.374,0.195 0.61,0.195c0.235,0 0.426,-0.063 0.574,-0.188c0.148,-0.126 0.243,-0.315 0.286,-0.568c0.063,0.22 0.187,0.391 0.37,0.511c0.181,0.12 0.415,0.18 0.702,0.181l0.146,0c0.48,0 0.833,-0.122 1.057,-0.366c0.225,-0.243 0.337,-0.626 0.337,-1.146c0,-0.376 -0.032,-0.813 -0.098,-1.31l-0.533,0Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,221.072438,128.126889)"><path d="M0,-0.742c-0.104,0 -0.192,0.035 -0.263,0.106c-0.071,0.072 -0.107,0.158 -0.107,0.263c0,0.104 0.036,0.193 0.107,0.264c0.071,0.073 0.159,0.109 0.263,0.109c0.104,0 0.192,-0.036 0.264,-0.109c0.072,-0.071 0.108,-0.16 0.108,-0.264c0,-0.105 -0.036,-0.191 -0.108,-0.263c-0.072,-0.071 -0.16,-0.106 -0.264,-0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,224.557645,113.796376)"><path d="M0,0.305c-0.098,-0.064 -0.148,-0.15 -0.148,-0.259c0,-0.073 0.026,-0.131 0.077,-0.174c0.051,-0.042 0.115,-0.064 0.193,-0.064c0.131,0 0.223,0.055 0.277,0.166l0.334,-0.042c-0.019,-0.175 -0.08,-0.313 -0.184,-0.411c-0.104,-0.1 -0.239,-0.15 -0.405,-0.15c-0.18,0 -0.331,0.059 -0.451,0.178c-0.12,0.118 -0.181,0.265 -0.181,0.44c0,0.204 0.081,0.356 0.244,0.458l-0.375,0.049l0,0.438l1.469,-0.203l0,-0.437l-0.497,0.074c-0.137,0.022 -0.255,0 -0.353,-0.063" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-179.833442)"><rect x="248.949" y="145.884" width="0.511" height="4.448" style="fill:currentColor;"/></g><g transform="matrix(2.030652,0,0,2.030652,255.589051,119.725676)"><path d="M0,-0.002c0,0.104 0.036,0.192 0.109,0.264c0.071,0.072 0.16,0.108 0.264,0.108c0.104,0 0.191,-0.036 0.263,-0.108c0.07,-0.072 0.106,-0.16 0.106,-0.264c0,-0.104 -0.036,-0.192 -0.106,-0.263c-0.072,-0.071 -0.159,-0.107 -0.263,-0.107c-0.104,0 -0.193,0.036 -0.264,0.107c-0.073,0.071 -0.109,0.159 -0.109,0.263" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,255.386798,117.168273)"><path d="M0,0.742c0.104,0 0.192,-0.035 0.263,-0.106c0.071,-0.072 0.107,-0.158 0.107,-0.263c0,-0.104 -0.036,-0.193 -0.107,-0.264c-0.071,-0.073 -0.159,-0.109 -0.263,-0.109c-0.104,0 -0.192,0.036 -0.264,0.109c-0.072,0.071 -0.108,0.16 -0.108,0.264c0,0.105 0.036,0.191 0.108,0.263c0.072,0.071 0.16,0.106 0.264,0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,254.399089,118.97068)"><path d="M0,0.742c0.104,0 0.192,-0.036 0.263,-0.108c0.071,-0.072 0.107,-0.16 0.107,-0.264c0,-0.104 -0.036,-0.192 -0.107,-0.263c-0.071,-0.071 -0.159,-0.107 -0.263,-0.107c-0.104,0 -0.192,0.036 -0.264,0.107c-0.072,0.071 -0.108,0.159 -0.108,0.263c0,0.104 0.036,0.192 0.108,0.264c0.072,0.072 0.16,0.108 0.264,0.108" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,262.862846,128.126889)"><path d="M0,-0.742c-0.104,0 -0.192,0.035 -0.263,0.106c-0.071,0.072 -0.107,0.158 -0.107,0.263c0,0.104 0.036,0.193 0.107,0.264c0.071,0.073 0.159,0.109 0.263,0.109c0.104,0 0.192,-0.036 0.264,-0.109c0.072,-0.071 0.108,-0.16 0.108,-0.264c0,-0.105 -0.036,-0.191 -0.108,-0.263c-0.072,-0.071 -0.16,-0.106 -0.264,-0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,262.77634,122.574072)"><path d="M0,-1.412c0.082,0.561 0.124,0.997 0.124,1.31c0,0.331 -0.064,0.569 -0.194,0.713c-0.128,0.144 -0.36,0.216 -0.692,0.217c-0.289,-0.001 -0.503,-0.068 -0.638,-0.202c-0.137,-0.135 -0.205,-0.346 -0.205,-0.632l0,-0.643l-0.507,0l0,0.643c0,0.286 -0.056,0.508 -0.168,0.665c-0.113,0.158 -0.272,0.237 -0.479,0.237c-0.193,0 -0.351,-0.076 -0.473,-0.228c-0.122,-0.151 -0.183,-0.376 -0.183,-0.674l-0.008,-0.387l-0.507,0l0.008,0.387c0,0.3 -0.06,0.526 -0.178,0.676c-0.119,0.15 -0.277,0.226 -0.475,0.226c-0.247,0 -0.429,-0.074 -0.546,-0.22c-0.117,-0.147 -0.175,-0.374 -0.175,-0.682l-0.008,-0.387l-0.51,0l0.006,0.387c0,0.281 -0.071,0.49 -0.213,0.628c-0.142,0.137 -0.344,0.206 -0.607,0.206l-0.001,0.001l0,-0.001c-0.26,0 -0.478,-0.067 -0.654,-0.202c-0.177,-0.135 -0.404,-0.405 -0.684,-0.81l-1.271,-1.924l2.457,-1.434l0.007,-0.668l-3.039,1.783l0,0.493l1.104,1.665c0.116,0.173 0.194,0.302 0.233,0.388c0.039,0.087 0.059,0.171 0.059,0.251c0,0.14 -0.065,0.251 -0.192,0.334c-0.128,0.082 -0.314,0.124 -0.557,0.124l-1.587,0c-0.173,0 -0.31,-0.013 -0.41,-0.037c-0.101,-0.025 -0.186,-0.075 -0.256,-0.148c-0.07,-0.073 -0.118,-0.172 -0.142,-0.296c-0.025,-0.124 -0.037,-0.291 -0.037,-0.499l0,-4.058l-0.508,0l0,5.106c0,0.461 -0.118,0.797 -0.353,1.006c-0.236,0.209 -0.608,0.314 -1.117,0.314c-0.537,0 -0.918,-0.119 -1.143,-0.357c-0.225,-0.238 -0.333,-0.603 -0.326,-1.095c0.006,-0.225 0.046,-0.525 0.117,-0.902l-0.508,0c-0.071,0.363 -0.11,0.699 -0.117,1.008c-0.007,0.628 0.149,1.106 0.469,1.435c0.319,0.329 0.822,0.493 1.508,0.493c0.601,0 1.057,-0.152 1.367,-0.454c0.31,-0.304 0.468,-0.744 0.472,-1.321c0.142,0.258 0.42,0.386 0.834,0.386l0,0.001l1.737,0c0.302,0 0.546,-0.065 0.731,-0.196c0.184,-0.129 0.299,-0.312 0.344,-0.546c0.168,0.253 0.358,0.44 0.571,0.561c0.214,0.12 0.462,0.181 0.746,0.181l0,-0.001l0,0.001c0.32,0 0.57,-0.056 0.749,-0.168c0.181,-0.113 0.297,-0.287 0.348,-0.524c0.055,0.241 0.171,0.428 0.349,0.559c0.177,0.131 0.403,0.197 0.677,0.197c0.493,0 0.779,-0.246 0.86,-0.739c0.057,0.232 0.17,0.413 0.34,0.544c0.171,0.13 0.374,0.195 0.611,0.195c0.234,0 0.425,-0.063 0.573,-0.188c0.149,-0.126 0.244,-0.315 0.286,-0.568c0.064,0.22 0.187,0.39 0.37,0.511c0.181,0.12 0.415,0.18 0.702,0.181l0.146,0c0.48,0 0.833,-0.122 1.057,-0.366c0.225,-0.243 0.337,-0.626 0.337,-1.146c0,-0.376 -0.032,-0.813 -0.098,-1.31l-0.533,0Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,270.221116,124.210777)"><path d="M0,-0.624c-0.104,0.208 -0.178,0.38 -0.224,0.516c-0.044,0.136 -0.067,0.286 -0.067,0.449c0,0.081 0.008,0.169 0.021,0.263l0.582,0c-0.013,-0.064 -0.02,-0.149 -0.02,-0.255c0,-0.249 0.065,-0.516 0.194,-0.799l0.257,-0.561l-0.438,-0.217l-0.305,0.604Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,278.92185,122.055646)"><path d="M0,0.959c-0.185,-0.132 -0.277,-0.321 -0.277,-0.564c0,-0.219 0.061,-0.386 0.181,-0.503c0.121,-0.117 0.289,-0.176 0.504,-0.176c0.162,0 0.293,0.038 0.396,0.115c0.104,0.075 0.163,0.178 0.18,0.308l0.507,0c-0.018,-0.318 -0.123,-0.564 -0.314,-0.74c-0.191,-0.176 -0.447,-0.265 -0.769,-0.265c-0.343,0 -0.627,0.118 -0.854,0.353c-0.225,0.236 -0.338,0.53 -0.338,0.882c0,0.339 0.116,0.621 0.347,0.845l-0.521,0.029l-0.007,0.582l2.588,-0.174l-0,-0.582l-0.728,0.049c-0.412,0.027 -0.71,-0.027 -0.895,-0.159" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,289.073891,118.235584)"><path d="M0,0.739c0.103,0 0.192,-0.036 0.264,-0.107c0.072,-0.071 0.108,-0.158 0.108,-0.263c0,-0.104 -0.036,-0.192 -0.108,-0.262c-0.072,-0.072 -0.161,-0.107 -0.264,-0.107c-0.105,0 -0.192,0.035 -0.264,0.107c-0.07,0.07 -0.106,0.158 -0.106,0.262c0,0.105 0.036,0.192 0.106,0.263c0.072,0.071 0.159,0.107 0.264,0.107" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,294.753015,128.126889)"><path d="M0,-0.742c-0.104,0 -0.192,0.035 -0.263,0.106c-0.07,0.072 -0.107,0.158 -0.107,0.263c0,0.104 0.037,0.193 0.107,0.264c0.071,0.073 0.159,0.109 0.263,0.109c0.104,0 0.192,-0.036 0.264,-0.109c0.073,-0.071 0.109,-0.16 0.109,-0.264c0,-0.105 -0.036,-0.191 -0.109,-0.263c-0.072,-0.071 -0.16,-0.106 -0.264,-0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,298.992203,117.491147)"><path d="M0,2.206c0,0.236 -0.012,0.425 -0.035,0.564c-0.024,0.14 -0.069,0.254 -0.135,0.341c-0.066,0.088 -0.152,0.146 -0.256,0.175c-0.104,0.03 -0.244,0.045 -0.419,0.045c-0.23,0 -0.401,-0.025 -0.515,-0.074c-0.114,-0.05 -0.196,-0.144 -0.248,-0.283c-0.052,-0.139 -0.078,-0.346 -0.078,-0.623l0,-0.749l-0.512,0l0,0.749c0,0.36 -0.062,0.613 -0.186,0.76c-0.125,0.146 -0.336,0.22 -0.634,0.22l-0.777,0c-0.23,0 -0.401,-0.025 -0.515,-0.074c-0.113,-0.05 -0.196,-0.144 -0.248,-0.283c-0.052,-0.139 -0.078,-0.346 -0.078,-0.623l0,-0.749l-0.512,0l0,0.749c0,0.36 -0.061,0.613 -0.186,0.76c-0.125,0.146 -0.336,0.22 -0.633,0.22c-0.313,0 -0.531,-0.067 -0.655,-0.2c-0.124,-0.134 -0.187,-0.371 -0.187,-0.709l0,-4.129l-0.511,-0l0,4.129c0,0.514 0.095,0.891 0.284,1.131c0.189,0.24 0.485,0.36 0.887,0.36l0.036,0c0.625,0 0.988,-0.228 1.09,-0.684c0.054,0.233 0.169,0.406 0.346,0.518c0.176,0.111 0.422,0.166 0.736,0.166l0.778,0c0.625,0 0.988,-0.228 1.09,-0.684c0.054,0.233 0.169,0.406 0.346,0.518c0.176,0.111 0.422,0.166 0.736,0.166l0.217,0c0.438,0 0.76,-0.127 0.969,-0.379c0.208,-0.254 0.312,-0.648 0.312,-1.183l0,-4.058l-0.507,0l0,3.913Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-182.213366)"><rect x="287.385" y="145.884" width="0.507" height="5.62" style="fill:currentColor;"/></g><g transform="matrix(2.030652,0,0,2.030652,312.119758,125.568268)"><path d="M0,-3.582l-0.437,0.39c0.53,0.561 0.901,0.994 1.111,1.297c0.211,0.305 0.315,0.561 0.312,0.769c-0.004,0.185 -0.109,0.322 -0.314,0.412c-0.205,0.09 -0.521,0.135 -0.949,0.135c-0.225,0 -0.397,-0.021 -0.515,-0.062c-0.118,-0.042 -0.197,-0.1 -0.236,-0.174c-0.039,-0.074 -0.06,-0.183 -0.062,-0.325l-0.511,0c0.002,0.196 0.023,0.362 0.063,0.497c0.041,0.135 0.111,0.252 0.21,0.351c0.099,0.1 0.236,0.173 0.41,0.22c0.174,0.047 0.393,0.072 0.655,0.072c0.596,0 1.037,-0.092 1.323,-0.275c0.285,-0.184 0.431,-0.472 0.438,-0.865c0.005,-0.306 -0.106,-0.642 -0.331,-1.01c-0.224,-0.368 -0.614,-0.845 -1.167,-1.432" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-182.213366)"><rect x="294.453" y="145.884" width="0.507" height="5.62" style="fill:currentColor;"/></g><g transform="matrix(2.030652,0,0,2.030652,333.667005,124.416279)"><path d="M0,-0.209c-0.145,0.131 -0.366,0.197 -0.664,0.197c-0.208,0 -0.41,-0.042 -0.605,-0.127c-0.195,-0.086 -0.367,-0.204 -0.513,-0.355c0.058,-0.126 0.103,-0.222 0.131,-0.288l0.078,-0.192c0.13,-0.307 0.265,-0.524 0.405,-0.648c0.139,-0.124 0.315,-0.186 0.525,-0.186c0.245,0 0.448,0.094 0.613,0.28c0.164,0.187 0.246,0.422 0.246,0.707c0,0.277 -0.072,0.481 -0.216,0.612m-5.257,0.13c-0.441,0 -0.754,-0.057 -0.941,-0.169c-0.187,-0.112 -0.28,-0.302 -0.28,-0.566c0,-0.265 0.074,-0.497 0.224,-0.696c0.151,-0.199 0.355,-0.298 0.613,-0.298c0.296,0 0.524,0.145 0.685,0.436c0.161,0.292 0.243,0.722 0.246,1.293l-0.547,-0Zm5.598,-1.863c-0.256,-0.298 -0.575,-0.449 -0.955,-0.449c-0.329,0 -0.602,0.098 -0.821,0.294c-0.217,0.194 -0.416,0.509 -0.596,0.942l-0.077,0.188c-0.107,0.251 -0.2,0.435 -0.278,0.552c-0.077,0.117 -0.172,0.202 -0.28,0.256c-0.109,0.053 -0.253,0.08 -0.433,0.08l-1.104,0c0,-0.739 -0.128,-1.308 -0.383,-1.709c-0.256,-0.402 -0.595,-0.603 -1.019,-0.603c-0.263,0 -0.502,0.074 -0.716,0.222c-0.214,0.149 -0.379,0.343 -0.497,0.586c-0.117,0.243 -0.176,0.506 -0.176,0.79c0,0.415 0.142,0.733 0.423,0.959c0.282,0.225 0.717,0.337 1.306,0.337l0.526,0c-0.055,0.395 -0.178,0.676 -0.369,0.845c-0.192,0.167 -0.474,0.252 -0.845,0.252c-0.315,0 -0.639,-0.047 -0.969,-0.139l0,0.611c0.321,0.073 0.637,0.11 0.944,0.11c0.528,0 0.934,-0.136 1.22,-0.408c0.285,-0.272 0.461,-0.696 0.527,-1.271l0.986,0c0.301,0 0.542,-0.039 0.723,-0.117c0.181,-0.079 0.34,-0.214 0.477,-0.405c0.358,0.391 0.821,0.586 1.388,0.586c0.436,0 0.775,-0.122 1.017,-0.366c0.243,-0.243 0.364,-0.585 0.364,-1.022c0,-0.448 -0.128,-0.821 -0.383,-1.121" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,301.943959,105.679048)"><path d="M0,-4.125c-0.556,0 -1.035,0.201 -1.436,0.603c-0.402,0.401 -0.603,0.88 -0.603,1.452c0,0.571 0.201,1.065 0.603,1.468c0.401,0.401 0.88,0.602 1.436,0.602l0,-0.016c0.556,0 1.035,-0.2 1.437,-0.602c0.401,-0.402 0.603,-0.881 0.603,-1.452c0,-0.572 -0.202,-1.051 -0.603,-1.452c-0.402,-0.402 -0.881,-0.603 -1.437,-0.603" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,337.794102,63.452659)"><path d="M0,13.889c-0.34,0.371 -0.803,0.556 -1.406,0.556l0.031,-0.016c-0.572,0 -1.035,-0.185 -1.375,-0.556c-0.34,-0.37 -0.494,-0.803 -0.479,-1.313c0,-0.509 0.155,-0.942 0.479,-1.298c0.324,-0.355 0.773,-0.54 1.36,-0.54c0.587,0 1.035,0.185 1.359,0.54c0.324,0.356 0.495,0.789 0.51,1.298c0.015,0.51 -0.139,0.958 -0.479,1.329m-50.378,-3.198l-14.351,0l3.089,-3.09c0.417,-0.417 0.927,-0.633 1.53,-0.633l7.909,0c0.603,0 1.051,0.185 1.36,0.556c0.309,0.371 0.463,0.819 0.463,1.344l0,1.823Zm58.438,-1.869c-0,0.494 -0.17,0.926 -0.51,1.297c-0.34,0.371 -0.803,0.557 -1.375,0.557l-2.21,0c-0.357,-1.105 -0.988,-1.997 -1.895,-2.673c-0.912,-0.68 -2.055,-1.02 -3.429,-1.02c-1.375,0 -2.518,0.356 -3.43,1.051c-0.912,0.695 -1.545,1.591 -1.9,2.688l-3.411,0l0,-0.031l-0.402,0c-0.571,0 -1.034,-0.186 -1.374,-0.556c-0.34,-0.371 -0.51,-0.803 -0.51,-1.298l0,-1.869l-3.739,0l0,1.869c0,0.495 -0.17,0.927 -0.509,1.298c-0.34,0.37 -0.804,0.556 -1.376,0.556l-5.926,0l0,-0.031l-0.278,0.031l0,-4.774l-3.723,0l0,4.774l-3.739,0l0,-3.723l-3.754,0l0,3.723l-3.739,0l0,-3.723l-3.723,0l0,3.723l-3.732,0l0,-1.854c0,-1.514 -0.494,-2.827 -1.467,-3.939c-0.973,-1.113 -2.348,-1.669 -4.11,-1.669l-7.631,0c-1.993,0 -3.553,0.649 -4.666,1.947l-2.889,3.429l0,-12.868l-3.754,0l0,18.692l24.517,0l0,-0.03l21.894,0l0,0.03l6.72,0c1.499,0 2.75,-0.432 3.755,-1.298c0.939,0.811 2.098,1.236 3.47,1.288c0.042,0.003 0.082,0.01 0.125,0.01l3.955,0c0.356,1.113 0.989,2.009 1.9,2.704c0.912,0.695 2.055,1.035 3.43,1.035l0.016,0c1.374,0 2.517,-0.34 3.429,-1.035c0.912,-0.695 1.545,-1.591 1.9,-2.704l2.19,0c1.776,0 3.151,-0.556 4.14,-1.668c0.989,-1.113 1.483,-2.425 1.483,-3.939l0,-13.101l-3.723,0l0,13.101Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-274.130821)"><rect x="320.343" y="161.98" width="3.754" height="18.693" style="fill:currentColor;"/></g></g></g></svg>
+      <span class="brand-sep">/</span>
+      <span class="brand-txt" style="color:var(--ink-soft); font-weight:600;">التقرير الشهري</span>
+    </div>
+    <nav class="topbar-links">
+      <a href="#works">الأعمال</a>
+      <a href="#content">المحتوى</a>
+      <a href="#performance">الأداء</a>
+      <a href="#google">جوجل</a>
+      <a href="#strategy">الخطة القادمة</a>
+    </nav>
+    <div class="topbar-meta"><span class="badge-month">يونيو 2026</span></div>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-blob"></div>
+  <div class="dotgrid"></div>
+  <div class="wrap" style="position:relative;">
+    <span class="eyebrow"><span class="dot3"><span></span><span></span><span></span></span> تقرير تحسين محركات البحث — SEO</span>
+    <h1>التقرير الشهري لموقع <em>المبسط</em></h1>
+    <p class="hero-sub">
+      ملخص كامل لأعمال شهر يونيو 2026: المحتوى والأرشفة والباك لينك، أداء الموقع في جوجل سيرش كونسول وأناليتكس،
+      وترتيب أهم الكلمات المفتاحية، إضافة إلى خطة العمل للشهر القادم.
+    </p>
+    <div class="hero-meta-row">
+      <div class="pill">الفترة <b>&nbsp;مايو – يونيو 2026</b></div>
+      <div class="pill">الموقع <b>&nbsp;almabsat.com</b></div>
+      <div class="pill">نوع التقرير <b>&nbsp;أداء SEO شهري</b></div>
+    </div>
+
+    <div class="hero-stats reveal">
+      <div class="hstat">
+        <div class="v num">227</div>
+        <div class="l">إجمالي النقرات (Search Console)</div>
+      </div>
+      <div class="hstat">
+        <div class="v num">29.5K</div>
+        <div class="l">إجمالي مرات الظهور</div>
+      </div>
+      <div class="hstat">
+        <div class="v num">116</div>
+        <div class="l">صفحة تمت أرشفتها في جوجل</div>
+      </div>
+      <div class="hstat">
+        <div class="v num">15</div>
+        <div class="l">مقالة SEO جديدة هذا الشهر</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ OVERVIEW ============ -->
+<section id="works">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>ملخص التقرير</span>
+      <h2>أهم الأعمال التي تمت خلال الشهر</h2>
+      <p>أربعة محاور رئيسية عملنا عليها هذا الشهر — كل محور موضّح بالتفصيل في الأقسام التالية من التقرير.</p>
+    </div>
+    <div class="ov-grid">
+      <a href="#content" class="ov-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h8M8 13h8M8 17h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <h3>المحتوى والأرشفة</h3>
+        <p>15 مقالة SEO، أرشفة 116 صفحة، و5 باك لينك جديدة.</p>
+      </a>
+      <a href="#performance" class="ov-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 20V10M12 20V4M20 20v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>أداء الموقع</h3>
+        <p>إحصائيات جوجل سيرش كونسول وجوجل أناليتكس لشهر مايو.</p>
+      </a>
+      <a href="#google" class="ov-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 3.5c-4.5 4.6-4.5 12.4 0 17M12 3.5c4.5 4.6 4.5 12.4 0 17M4 12h16" stroke="currentColor" stroke-width="1.3"/></svg></div>
+        <h3>النتائج من جوجل</h3>
+        <p>ترتيب أبرز الكلمات المفتاحية في نتائج البحث الفعلية.</p>
+      </a>
+      <a href="#strategy" class="ov-card reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 19l4.5-9L14 15l5-11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>استراتيجية الشهر القادم</h3>
+        <p>خطة العمل والأولويات لتطوير الظهور خلال الشهر القادم.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TASK CHECKLIST ============ -->
+<section style="background:var(--indigo-50); padding-top:0;">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>جدول المحتويات</span>
+      <h2>تفاصيل الأعمال المنفذة</h2>
+    </div>
+    <div class="task-grid">
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>اختيار 15 كلمة مفتاحية لـ 15 مقالة عربية.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>كتابة محتوى لـ 15 مقالة مع التركيز على الكلمات المفتاحية.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>اختيار 15 كلمة مفتاحية إضافية للمقالات باللغة الإنجليزية.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>ربط المقالات بروابط داخلية (Internal Link) للكلمات المهمة لتحسين ترتيبها.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>تهيئة المقالات لمحركات البحث: عنوان جذاب، وصف قصير، وسوم، ولينكات داخلية.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>العمل على أرشفة صفحات الموقع وأرشفة صفحات المحتوى في جوجل.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>متابعة الكلمات المتصدرة على جوجل بشكل دوري.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>عمل باك لينك (Backlinks) جديدة لدعم سلطة الموقع.</p></div>
+      <div class="task reveal"><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#c4965a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p>متابعة أدوات التحليل وتحليل حالة الموقع بشكل مستمر.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTENT: ARCHIVING ============ -->
+<section id="content">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>المحتوى — أولاً: الأرشفة</span>
+      <h2>تسريع أرشفة صفحات الموقع في جوجل</h2>
+      <p>أي تعديل بسيط يتم على أي صفحة في المتجر يُتبع بأرشفة يدوية فورية لتسريع قراءتها من جوجل. الرسم البياني التالي يوضح تطوّر عدد الصفحات المؤرشفة خلال الشهر.</p>
+    </div>
+    <div class="chart-card reveal">
+      <div class="chart-top">
+        <div>
+          <div class="v num">116</div>
+          <div class="l">صفحة متأثرة تمت أرشفتها (Affected pages)</div>
+        </div>
+        <div class="perf-source">مصدر البيانات: Google Search Console</div>
+      </div>
+      <div class="bars" id="archBars"></div>
+      <div class="chart-axis"><span>30/3</span><span>19/4</span><span>9/5</span><span>29/5</span><span>8/6</span><span>اليوم</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTENT: ARTICLES + BACKLINKS ============ -->
+<section style="background:var(--indigo-50);">
+  <div class="wrap" style="display:flex; flex-direction:column; gap:70px;">
+
+    <div class="split reveal">
+      <div class="card-plain">
+        <span class="s-kicker" style="margin-bottom:10px;"><span class="dot3"><span></span><span></span><span></span></span>ثانياً: المقالات</span>
+        <h3 style="font-size:24px; font-weight:800;">15 مقالة جديدة مُحسّنة لمحركات البحث</h3>
+        <ul class="feat-list">
+          <li><span class="b"></span>اختيار 15 كلمة مفتاحية لكتابة محتوى قوي يخدم التسويق للموقع وأقسام المنتجات والأسعار.</li>
+          <li><span class="b"></span>إضافة عناوين جذابة ووصف قصير مشوّق لكل مقالة.</li>
+          <li><span class="b"></span>إضافة المواضيع المتعلقة بكل مقال لتعزيز الربط الداخلي.</li>
+          <li><span class="b"></span>إضافة الوسوم (Tags) التي يبحث بها الزائر فعلياً.</li>
+        </ul>
+        <a class="link-cta" href="https://docs.google.com/spreadsheets/d/1A7GIiMFE9IR29hHJTAcv-VQiqk5BLz1L9BezgBBM0ts/edit?gid=2123829854#gid=2123829854" target="_blank" rel="noopener">
+          مراجعة ملف المقالات كاملاً
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="stat-block">
+        <div class="glow"></div>
+        <div class="big num">15</div>
+        <div class="cap">مقالة عربية جديدة مركّزة على كلمات مفتاحية مختارة بعناية لخدمة رحلة الزائر من البحث حتى الشراء.</div>
+        <div class="chip-list">
+          <span class="chip" style="background:rgba(255,255,255,.12); color:#fff;">عناوين جذابة</span>
+          <span class="chip" style="background:rgba(255,255,255,.12); color:#fff;">وصف قصير</span>
+          <span class="chip" style="background:rgba(255,255,255,.12); color:#fff;">وسوم بحث</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="split rev reveal">
+      <div class="stat-block">
+        <div class="glow"></div>
+        <div class="big num">5</div>
+        <div class="cap">باك لينكات جديدة تعمل على بناء سلطة الموقع (Domain Authority) وجذب زيارات فعلية من مصادر خارجية موثوقة.</div>
+      </div>
+      <div class="card-plain">
+        <span class="s-kicker" style="margin-bottom:10px;"><span class="dot3"><span></span><span></span><span></span></span>ثالثاً: الباك لينك</span>
+        <h3 style="font-size:24px; font-weight:800;">بناء سلطة الموقع عبر باك لينك خارجي</h3>
+        <p style="color:var(--ink-soft); font-size:14.5px; margin-top:12px;">
+          تم العمل على 5 باك لينك للموقع بهدف بناء سلطة الموقع، وجذب زيارات فعلية، بالإضافة إلى دعم أداء الموقع في محركات البحث.
+        </p>
+        <a class="link-cta" href="https://docs.google.com/spreadsheets/d/13xi31VD08YfzMLLCU40i80OCRatZU0S2VpWqkyYIAkM/edit?gid=0#gid=0" target="_blank" rel="noopener">
+          مراجعة قائمة الباك لينك
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ TOP KEYWORDS ============ -->
+<section>
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>الكلمات المفتاحية</span>
+      <h2>الكلمات التي يظهر بها متجر المبسط</h2>
+      <p>أعلى 12 كلمة بحث من حيث عدد مرات الظهور (Impressions) في جوجل سيرش كونسول خلال الشهر.</p>
+    </div>
+    <div class="card-plain reveal">
+      <div id="kwList"></div>
+    </div>
+    <p style="margin-top:18px; font-size:13.5px; color:var(--ink-soft);">
+      يمكنكم الاطلاع على الملف الكامل للكلمات المفتاحية من
+      <a href="https://docs.google.com/spreadsheets/d/1SF7TNAHn2LgJX2eKPGk7JmXUYGdDGyL9lxzIxv8v6GY/edit?gid=2054878904#gid=2054878904" target="_blank" rel="noopener" style="color:var(--indigo-600); font-weight:700; border-bottom:1px solid var(--indigo-200);">هنا</a>.
+    </p>
+  </div>
+</section>
+
+<!-- ============ DIVIDER: PERFORMANCE ============ -->
+<div class="divider">
+  <div class="wrap">
+    <div>
+      <span class="en">Website Performance</span>
+      <h2>أداء الموقع</h2>
+    </div>
+    <div class="divider-idx">02</div>
+  </div>
+</div>
+
+<section id="performance">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>جوجل سيرش كونسول — خلال شهر مايو</span>
+      <h2>إحصائيات الظهور والنقرات</h2>
+    </div>
+    <div class="perf-grid reveal">
+      <div class="perf-card">
+        <div class="v num">227</div>
+        <div class="l">إجمالي النقرات (Total clicks)</div>
+      </div>
+      <div class="perf-card">
+        <div class="v num">29.5K</div>
+        <div class="l">إجمالي مرات الظهور (Total impressions)</div>
+      </div>
+      <div class="perf-card">
+        <div class="v num">0.8%</div>
+        <div class="l">متوسط نسبة النقر (Average CTR)</div>
+      </div>
+      <div class="perf-card">
+        <div class="v num">9.4</div>
+        <div class="l">متوسط الترتيب (Average position)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--indigo-50);">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>جوجل أناليتكس — خلال شهر مايو</span>
+      <h2>سلوك الزوار على الموقع</h2>
+      <p>القناة العضوية (Organic Search) هي المصدر المهيمن على زيارات الموقع، بما يعكس أثر أعمال تحسين محركات البحث.</p>
+    </div>
+
+    <div class="perf-grid reveal" style="margin-bottom:20px;">
+      <div class="perf-card">
+        <div class="v num">213</div>
+        <div class="l">إجمالي المستخدمين — <b>206</b> من البحث العضوي (%97)</div>
+      </div>
+      <div class="perf-card">
+        <div class="v num">209</div>
+        <div class="l">مستخدمون جدد — <b>206</b> من البحث العضوي (%99)</div>
+      </div>
+      <div class="perf-card">
+        <div class="v num">51s</div>
+        <div class="l">متوسط وقت التفاعل لكل مستخدم نشط</div>
+      </div>
+      <div class="perf-card">
+        <div class="v num">1,791</div>
+        <div class="l">إجمالي الأحداث (Events) — <b>1,673</b> من البحث العضوي</div>
+      </div>
+    </div>
+
+    <div class="card-plain reveal">
+      <h3 style="font-size:17px; font-weight:700; margin-bottom:4px;">أداء الجلسات (Sessions) حسب القناة</h3>
+      <div class="table-scroll">
+        <table class="ga-table">
+          <thead>
+            <tr>
+              <th>القناة</th>
+              <th>الجلسات المتفاعلة</th>
+              <th>معدل التفاعل</th>
+              <th>متوسط وقت التفاعل</th>
+              <th>الأحداث لكل جلسة</th>
+              <th>إجمالي الأحداث</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>الإجمالي</td>
+              <td>179</td>
+              <td>55.08%</td>
+              <td>33s</td>
+              <td>5.51</td>
+              <td>1,791</td>
+            </tr>
+            <tr>
+              <td>البحث العضوي <span class="tag">98.9%</span></td>
+              <td>177</td>
+              <td>54.97%</td>
+              <td>33s</td>
+              <td>5.50</td>
+              <td>1,772</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIVIDER: GOOGLE RESULTS ============ -->
+<div class="divider" id="google">
+  <div class="wrap">
+    <div>
+      <span class="en">Results from Google</span>
+      <h2>النتائج من جوجل</h2>
+    </div>
+    <div class="divider-idx">03</div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>ترتيب الظهور الفعلي</span>
+      <h2>موقع مبسط في نتائج بحث جوجل</h2>
+      <p>ترتيب فعلي لأهم الكلمات المفتاحية كما تظهر اليوم في صفحات نتائج جوجل — كلما اقترب المؤشر من المركز، كان الترتيب أفضل.</p>
+    </div>
+    <div class="rank-grid" id="rankGrid"></div>
+  </div>
+</section>
+
+<!-- ============ STRATEGY ============ -->
+<section id="strategy" style="background:var(--indigo-50);">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <span class="s-kicker"><span class="dot3"><span></span><span></span><span></span></span>التخطيط القادم</span>
+      <h2>استراتيجية الشهر الجديد</h2>
+      <p>بناءً على نتائج هذا الشهر، هذه هي الأولويات الثمانية للعمل عليها خلال الشهر القادم.</p>
+    </div>
+    <div class="road">
+      <div class="road-list">
+        <div class="road-item reveal">
+          <div class="road-num">01</div>
+          <div class="road-body"><h4>كلمات مفتاحية جديدة</h4><p>اختيار كلمات مفتاحية جديدة لـ 15 مقالة جديدة.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">02</div>
+          <div class="road-body"><h4>كتابة المحتوى</h4><p>كتابة المحتوى لـ 15 مقالة جديدة مع التركيز على الكلمات المفتاحية.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">03</div>
+          <div class="road-body"><h4>تحسين المقالات الحالية</h4><p>العمل على تحسين محتوى المقالات والصور والعناوين المنشورة سابقاً.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">04</div>
+          <div class="road-body"><h4>تحسينات الظهور في جوجل</h4><p>تحسين العنوان والوصف الترويجي لزيادة نسبة الظهور ومعدل الزوار القادمين من جوجل.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">05</div>
+          <div class="road-body"><h4>استكمال الأرشفة</h4><p>استكمال أرشفة صفحات الموقع المتبقية على جوجل.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">06</div>
+          <div class="road-body"><h4>متابعة الكلمات المتصدرة</h4><p>الاستمرار في متابعة أداء وترتيب الكلمات المتصدرة حالياً.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">07</div>
+          <div class="road-body"><h4>الربط الداخلي</h4><p>الربط بين المقالات بروابط داخلية إضافية داخل الموقع.</p></div>
+        </div>
+        <div class="road-item reveal">
+          <div class="road-num">08</div>
+          <div class="road-body"><h4>تحسين الصور</h4><p>إضافة نص بديل (Alt text) للصور يتضمن الكلمة المفتاحية المستهدفة.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg class="logo-mark" viewBox="0 0 834 417" xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/"><g transform="matrix(2.083333,0,0,2.083333,0,0)"><rect id="Artboard1" x="0" y="0" width="400" height="200" style="fill:none;"/><g id="Artboard11" serif:id="Artboard1"><g transform="matrix(2.030652,0,0,2.030652,142.767863,92.443463)"><path d="M0,-0.947l-3.121,0.011c-1.297,0.004 -2.455,-1.379 -2.502,-3.037l-0.146,-5.105c-0.049,-1.73 1.154,-2.813 2.511,-2.329l3.112,1.11c1.003,0.358 1.771,1.591 1.817,2.892l0.141,3.942c0.05,1.402 -0.735,2.512 -1.812,2.516m0.499,11.156l-2.792,1.239c-1.425,0.633 -2.907,-0.617 -2.962,-2.566l-0.132,-4.619c-0.045,-1.548 0.872,-2.817 2.07,-2.915l2.855,-0.234c1.19,-0.097 2.224,1.153 2.279,2.712l0.127,3.582c0.044,1.246 -0.543,2.401 -1.445,2.801m-10.118,3.612l-8.12,3.404c-2.143,0.897 -4.312,-0.501 -4.343,-2.904l-0.102,-8.028c-0.024,-1.919 1.406,-3.517 3.209,-3.664l8.253,-0.675c1.571,-0.129 2.904,1.285 2.951,3.071l0.143,5.444c0.038,1.455 -0.773,2.841 -1.991,3.352m-18.167,-18.618l-0.13,-17.407l17.404,6.855c1.295,0.51 2.255,1.951 2.294,3.407l0.214,8.125c0.042,1.616 -1.023,2.901 -2.461,2.906l-13.244,0.045c-2.169,0.008 -4.061,-1.78 -4.077,-3.931m-6.648,-26.896l-0.295,-0.091l-22.74,13.228l0.347,30.69c0.035,3.557 1.952,6.829 5.037,8.597l17.634,10.106l0.272,-0.084l41.854,-13.013l0,-36.482l-42.109,-12.951Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,200.951724,115.80997)"><path d="M0,3.926c-0.374,0.156 -0.955,0.233 -1.746,0.233l-0.821,0c0.266,-0.528 0.589,-0.947 0.972,-1.256c0.381,-0.311 0.79,-0.466 1.223,-0.466c0.158,0 0.3,0.024 0.424,0.072c0.124,0.047 0.222,0.108 0.295,0.183c0.071,0.077 0.126,0.157 0.161,0.244c0.035,0.086 0.054,0.175 0.054,0.265c0,0.328 -0.188,0.57 -0.562,0.725m9.866,-2.007c0.082,0.561 0.124,0.997 0.124,1.31c0,0.331 -0.064,0.569 -0.194,0.713c-0.128,0.144 -0.36,0.216 -0.692,0.217c-0.289,-0.001 -0.503,-0.068 -0.638,-0.202c-0.137,-0.135 -0.205,-0.346 -0.205,-0.632l0,-0.642l-0.507,0l0,0.642c0,0.286 -0.057,0.508 -0.169,0.665c-0.112,0.158 -0.272,0.237 -0.478,0.237c-0.194,0 -0.352,-0.076 -0.474,-0.228c-0.121,-0.151 -0.183,-0.376 -0.183,-0.674l-0.007,-0.387l-0.507,0l0.007,0.387c0,0.3 -0.06,0.526 -0.177,0.676c-0.119,0.151 -0.278,0.226 -0.476,0.226c-0.246,0 -0.428,-0.074 -0.545,-0.22c-0.117,-0.147 -0.176,-0.374 -0.176,-0.682l-0.007,-0.387l-0.511,0l0.006,0.387c0,0.281 -0.07,0.491 -0.212,0.628c-0.143,0.137 -0.345,0.206 -0.607,0.206l-0.777,0l-0.001,0.001l0,-0.001l-0.774,0c-0.381,0 -0.654,-0.079 -0.819,-0.238c0.135,-0.189 0.202,-0.43 0.202,-0.72c0,-0.138 -0.018,-0.27 -0.052,-0.398c-0.034,-0.128 -0.089,-0.25 -0.165,-0.366c-0.076,-0.116 -0.167,-0.217 -0.275,-0.305c-0.108,-0.088 -0.239,-0.157 -0.396,-0.208c-0.156,-0.05 -0.328,-0.077 -0.514,-0.077c-0.718,0 -1.367,0.346 -1.949,1.034l0,-3.76l-0.511,0l0,4.509c-0.079,0.138 -0.16,0.313 -0.246,0.529l-0.713,0l0,0.582l1.86,0c1.115,0 1.907,-0.15 2.378,-0.451c0.25,0.3 0.6,0.45 1.051,0.451l1.556,0c0.319,0 0.569,-0.056 0.748,-0.168c0.18,-0.113 0.296,-0.287 0.348,-0.524c0.055,0.241 0.171,0.428 0.348,0.559c0.178,0.131 0.403,0.197 0.678,0.197c0.493,0 0.779,-0.246 0.859,-0.739c0.057,0.232 0.171,0.413 0.341,0.544c0.17,0.13 0.374,0.195 0.61,0.195c0.235,0 0.426,-0.063 0.574,-0.188c0.148,-0.126 0.243,-0.315 0.286,-0.568c0.063,0.22 0.187,0.391 0.37,0.511c0.181,0.12 0.415,0.18 0.702,0.181l0.146,0c0.48,0 0.833,-0.122 1.057,-0.366c0.225,-0.243 0.337,-0.626 0.337,-1.146c0,-0.376 -0.032,-0.813 -0.098,-1.31l-0.533,0Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,221.072438,128.126889)"><path d="M0,-0.742c-0.104,0 -0.192,0.035 -0.263,0.106c-0.071,0.072 -0.107,0.158 -0.107,0.263c0,0.104 0.036,0.193 0.107,0.264c0.071,0.073 0.159,0.109 0.263,0.109c0.104,0 0.192,-0.036 0.264,-0.109c0.072,-0.071 0.108,-0.16 0.108,-0.264c0,-0.105 -0.036,-0.191 -0.108,-0.263c-0.072,-0.071 -0.16,-0.106 -0.264,-0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,224.557645,113.796376)"><path d="M0,0.305c-0.098,-0.064 -0.148,-0.15 -0.148,-0.259c0,-0.073 0.026,-0.131 0.077,-0.174c0.051,-0.042 0.115,-0.064 0.193,-0.064c0.131,0 0.223,0.055 0.277,0.166l0.334,-0.042c-0.019,-0.175 -0.08,-0.313 -0.184,-0.411c-0.104,-0.1 -0.239,-0.15 -0.405,-0.15c-0.18,0 -0.331,0.059 -0.451,0.178c-0.12,0.118 -0.181,0.265 -0.181,0.44c0,0.204 0.081,0.356 0.244,0.458l-0.375,0.049l0,0.438l1.469,-0.203l0,-0.437l-0.497,0.074c-0.137,0.022 -0.255,0 -0.353,-0.063" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-179.833442)"><rect x="248.949" y="145.884" width="0.511" height="4.448" style="fill:currentColor;"/></g><g transform="matrix(2.030652,0,0,2.030652,255.589051,119.725676)"><path d="M0,-0.002c0,0.104 0.036,0.192 0.109,0.264c0.071,0.072 0.16,0.108 0.264,0.108c0.104,0 0.191,-0.036 0.263,-0.108c0.07,-0.072 0.106,-0.16 0.106,-0.264c0,-0.104 -0.036,-0.192 -0.106,-0.263c-0.072,-0.071 -0.159,-0.107 -0.263,-0.107c-0.104,0 -0.193,0.036 -0.264,0.107c-0.073,0.071 -0.109,0.159 -0.109,0.263" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,255.386798,117.168273)"><path d="M0,0.742c0.104,0 0.192,-0.035 0.263,-0.106c0.071,-0.072 0.107,-0.158 0.107,-0.263c0,-0.104 -0.036,-0.193 -0.107,-0.264c-0.071,-0.073 -0.159,-0.109 -0.263,-0.109c-0.104,0 -0.192,0.036 -0.264,0.109c-0.072,0.071 -0.108,0.16 -0.108,0.264c0,0.105 0.036,0.191 0.108,0.263c0.072,0.071 0.16,0.106 0.264,0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,254.399089,118.97068)"><path d="M0,0.742c0.104,0 0.192,-0.036 0.263,-0.108c0.071,-0.072 0.107,-0.16 0.107,-0.264c0,-0.104 -0.036,-0.192 -0.107,-0.263c-0.071,-0.071 -0.159,-0.107 -0.263,-0.107c-0.104,0 -0.192,0.036 -0.264,0.107c-0.072,0.071 -0.108,0.159 -0.108,0.263c0,0.104 0.036,0.192 0.108,0.264c0.072,0.072 0.16,0.108 0.264,0.108" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,262.862846,128.126889)"><path d="M0,-0.742c-0.104,0 -0.192,0.035 -0.263,0.106c-0.071,0.072 -0.107,0.158 -0.107,0.263c0,0.104 0.036,0.193 0.107,0.264c0.071,0.073 0.159,0.109 0.263,0.109c0.104,0 0.192,-0.036 0.264,-0.109c0.072,-0.071 0.108,-0.16 0.108,-0.264c0,-0.105 -0.036,-0.191 -0.108,-0.263c-0.072,-0.071 -0.16,-0.106 -0.264,-0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,262.77634,122.574072)"><path d="M0,-1.412c0.082,0.561 0.124,0.997 0.124,1.31c0,0.331 -0.064,0.569 -0.194,0.713c-0.128,0.144 -0.36,0.216 -0.692,0.217c-0.289,-0.001 -0.503,-0.068 -0.638,-0.202c-0.137,-0.135 -0.205,-0.346 -0.205,-0.632l0,-0.643l-0.507,0l0,0.643c0,0.286 -0.056,0.508 -0.168,0.665c-0.113,0.158 -0.272,0.237 -0.479,0.237c-0.193,0 -0.351,-0.076 -0.473,-0.228c-0.122,-0.151 -0.183,-0.376 -0.183,-0.674l-0.008,-0.387l-0.507,0l0.008,0.387c0,0.3 -0.06,0.526 -0.178,0.676c-0.119,0.15 -0.277,0.226 -0.475,0.226c-0.247,0 -0.429,-0.074 -0.546,-0.22c-0.117,-0.147 -0.175,-0.374 -0.175,-0.682l-0.008,-0.387l-0.51,0l0.006,0.387c0,0.281 -0.071,0.49 -0.213,0.628c-0.142,0.137 -0.344,0.206 -0.607,0.206l-0.001,0.001l0,-0.001c-0.26,0 -0.478,-0.067 -0.654,-0.202c-0.177,-0.135 -0.404,-0.405 -0.684,-0.81l-1.271,-1.924l2.457,-1.434l0.007,-0.668l-3.039,1.783l0,0.493l1.104,1.665c0.116,0.173 0.194,0.302 0.233,0.388c0.039,0.087 0.059,0.171 0.059,0.251c0,0.14 -0.065,0.251 -0.192,0.334c-0.128,0.082 -0.314,0.124 -0.557,0.124l-1.587,0c-0.173,0 -0.31,-0.013 -0.41,-0.037c-0.101,-0.025 -0.186,-0.075 -0.256,-0.148c-0.07,-0.073 -0.118,-0.172 -0.142,-0.296c-0.025,-0.124 -0.037,-0.291 -0.037,-0.499l0,-4.058l-0.508,0l0,5.106c0,0.461 -0.118,0.797 -0.353,1.006c-0.236,0.209 -0.608,0.314 -1.117,0.314c-0.537,0 -0.918,-0.119 -1.143,-0.357c-0.225,-0.238 -0.333,-0.603 -0.326,-1.095c0.006,-0.225 0.046,-0.525 0.117,-0.902l-0.508,0c-0.071,0.363 -0.11,0.699 -0.117,1.008c-0.007,0.628 0.149,1.106 0.469,1.435c0.319,0.329 0.822,0.493 1.508,0.493c0.601,0 1.057,-0.152 1.367,-0.454c0.31,-0.304 0.468,-0.744 0.472,-1.321c0.142,0.258 0.42,0.386 0.834,0.386l0,0.001l1.737,0c0.302,0 0.546,-0.065 0.731,-0.196c0.184,-0.129 0.299,-0.312 0.344,-0.546c0.168,0.253 0.358,0.44 0.571,0.561c0.214,0.12 0.462,0.181 0.746,0.181l0,-0.001l0,0.001c0.32,0 0.57,-0.056 0.749,-0.168c0.181,-0.113 0.297,-0.287 0.348,-0.524c0.055,0.241 0.171,0.428 0.349,0.559c0.177,0.131 0.403,0.197 0.677,0.197c0.493,0 0.779,-0.246 0.86,-0.739c0.057,0.232 0.17,0.413 0.34,0.544c0.171,0.13 0.374,0.195 0.611,0.195c0.234,0 0.425,-0.063 0.573,-0.188c0.149,-0.126 0.244,-0.315 0.286,-0.568c0.064,0.22 0.187,0.39 0.37,0.511c0.181,0.12 0.415,0.18 0.702,0.181l0.146,0c0.48,0 0.833,-0.122 1.057,-0.366c0.225,-0.243 0.337,-0.626 0.337,-1.146c0,-0.376 -0.032,-0.813 -0.098,-1.31l-0.533,0Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,270.221116,124.210777)"><path d="M0,-0.624c-0.104,0.208 -0.178,0.38 -0.224,0.516c-0.044,0.136 -0.067,0.286 -0.067,0.449c0,0.081 0.008,0.169 0.021,0.263l0.582,0c-0.013,-0.064 -0.02,-0.149 -0.02,-0.255c0,-0.249 0.065,-0.516 0.194,-0.799l0.257,-0.561l-0.438,-0.217l-0.305,0.604Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,278.92185,122.055646)"><path d="M0,0.959c-0.185,-0.132 -0.277,-0.321 -0.277,-0.564c0,-0.219 0.061,-0.386 0.181,-0.503c0.121,-0.117 0.289,-0.176 0.504,-0.176c0.162,0 0.293,0.038 0.396,0.115c0.104,0.075 0.163,0.178 0.18,0.308l0.507,0c-0.018,-0.318 -0.123,-0.564 -0.314,-0.74c-0.191,-0.176 -0.447,-0.265 -0.769,-0.265c-0.343,0 -0.627,0.118 -0.854,0.353c-0.225,0.236 -0.338,0.53 -0.338,0.882c0,0.339 0.116,0.621 0.347,0.845l-0.521,0.029l-0.007,0.582l2.588,-0.174l-0,-0.582l-0.728,0.049c-0.412,0.027 -0.71,-0.027 -0.895,-0.159" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,289.073891,118.235584)"><path d="M0,0.739c0.103,0 0.192,-0.036 0.264,-0.107c0.072,-0.071 0.108,-0.158 0.108,-0.263c0,-0.104 -0.036,-0.192 -0.108,-0.262c-0.072,-0.072 -0.161,-0.107 -0.264,-0.107c-0.105,0 -0.192,0.035 -0.264,0.107c-0.07,0.07 -0.106,0.158 -0.106,0.262c0,0.105 0.036,0.192 0.106,0.263c0.072,0.071 0.159,0.107 0.264,0.107" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,294.753015,128.126889)"><path d="M0,-0.742c-0.104,0 -0.192,0.035 -0.263,0.106c-0.07,0.072 -0.107,0.158 -0.107,0.263c0,0.104 0.037,0.193 0.107,0.264c0.071,0.073 0.159,0.109 0.263,0.109c0.104,0 0.192,-0.036 0.264,-0.109c0.073,-0.071 0.109,-0.16 0.109,-0.264c0,-0.105 -0.036,-0.191 -0.109,-0.263c-0.072,-0.071 -0.16,-0.106 -0.264,-0.106" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,298.992203,117.491147)"><path d="M0,2.206c0,0.236 -0.012,0.425 -0.035,0.564c-0.024,0.14 -0.069,0.254 -0.135,0.341c-0.066,0.088 -0.152,0.146 -0.256,0.175c-0.104,0.03 -0.244,0.045 -0.419,0.045c-0.23,0 -0.401,-0.025 -0.515,-0.074c-0.114,-0.05 -0.196,-0.144 -0.248,-0.283c-0.052,-0.139 -0.078,-0.346 -0.078,-0.623l0,-0.749l-0.512,0l0,0.749c0,0.36 -0.062,0.613 -0.186,0.76c-0.125,0.146 -0.336,0.22 -0.634,0.22l-0.777,0c-0.23,0 -0.401,-0.025 -0.515,-0.074c-0.113,-0.05 -0.196,-0.144 -0.248,-0.283c-0.052,-0.139 -0.078,-0.346 -0.078,-0.623l0,-0.749l-0.512,0l0,0.749c0,0.36 -0.061,0.613 -0.186,0.76c-0.125,0.146 -0.336,0.22 -0.633,0.22c-0.313,0 -0.531,-0.067 -0.655,-0.2c-0.124,-0.134 -0.187,-0.371 -0.187,-0.709l0,-4.129l-0.511,-0l0,4.129c0,0.514 0.095,0.891 0.284,1.131c0.189,0.24 0.485,0.36 0.887,0.36l0.036,0c0.625,0 0.988,-0.228 1.09,-0.684c0.054,0.233 0.169,0.406 0.346,0.518c0.176,0.111 0.422,0.166 0.736,0.166l0.778,0c0.625,0 0.988,-0.228 1.09,-0.684c0.054,0.233 0.169,0.406 0.346,0.518c0.176,0.111 0.422,0.166 0.736,0.166l0.217,0c0.438,0 0.76,-0.127 0.969,-0.379c0.208,-0.254 0.312,-0.648 0.312,-1.183l0,-4.058l-0.507,0l0,3.913Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-182.213366)"><rect x="287.385" y="145.884" width="0.507" height="5.62" style="fill:currentColor;"/></g><g transform="matrix(2.030652,0,0,2.030652,312.119758,125.568268)"><path d="M0,-3.582l-0.437,0.39c0.53,0.561 0.901,0.994 1.111,1.297c0.211,0.305 0.315,0.561 0.312,0.769c-0.004,0.185 -0.109,0.322 -0.314,0.412c-0.205,0.09 -0.521,0.135 -0.949,0.135c-0.225,0 -0.397,-0.021 -0.515,-0.062c-0.118,-0.042 -0.197,-0.1 -0.236,-0.174c-0.039,-0.074 -0.06,-0.183 -0.062,-0.325l-0.511,0c0.002,0.196 0.023,0.362 0.063,0.497c0.041,0.135 0.111,0.252 0.21,0.351c0.099,0.1 0.236,0.173 0.41,0.22c0.174,0.047 0.393,0.072 0.655,0.072c0.596,0 1.037,-0.092 1.323,-0.275c0.285,-0.184 0.431,-0.472 0.438,-0.865c0.005,-0.306 -0.106,-0.642 -0.331,-1.01c-0.224,-0.368 -0.614,-0.845 -1.167,-1.432" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-182.213366)"><rect x="294.453" y="145.884" width="0.507" height="5.62" style="fill:currentColor;"/></g><g transform="matrix(2.030652,0,0,2.030652,333.667005,124.416279)"><path d="M0,-0.209c-0.145,0.131 -0.366,0.197 -0.664,0.197c-0.208,0 -0.41,-0.042 -0.605,-0.127c-0.195,-0.086 -0.367,-0.204 -0.513,-0.355c0.058,-0.126 0.103,-0.222 0.131,-0.288l0.078,-0.192c0.13,-0.307 0.265,-0.524 0.405,-0.648c0.139,-0.124 0.315,-0.186 0.525,-0.186c0.245,0 0.448,0.094 0.613,0.28c0.164,0.187 0.246,0.422 0.246,0.707c0,0.277 -0.072,0.481 -0.216,0.612m-5.257,0.13c-0.441,0 -0.754,-0.057 -0.941,-0.169c-0.187,-0.112 -0.28,-0.302 -0.28,-0.566c0,-0.265 0.074,-0.497 0.224,-0.696c0.151,-0.199 0.355,-0.298 0.613,-0.298c0.296,0 0.524,0.145 0.685,0.436c0.161,0.292 0.243,0.722 0.246,1.293l-0.547,-0Zm5.598,-1.863c-0.256,-0.298 -0.575,-0.449 -0.955,-0.449c-0.329,0 -0.602,0.098 -0.821,0.294c-0.217,0.194 -0.416,0.509 -0.596,0.942l-0.077,0.188c-0.107,0.251 -0.2,0.435 -0.278,0.552c-0.077,0.117 -0.172,0.202 -0.28,0.256c-0.109,0.053 -0.253,0.08 -0.433,0.08l-1.104,0c0,-0.739 -0.128,-1.308 -0.383,-1.709c-0.256,-0.402 -0.595,-0.603 -1.019,-0.603c-0.263,0 -0.502,0.074 -0.716,0.222c-0.214,0.149 -0.379,0.343 -0.497,0.586c-0.117,0.243 -0.176,0.506 -0.176,0.79c0,0.415 0.142,0.733 0.423,0.959c0.282,0.225 0.717,0.337 1.306,0.337l0.526,0c-0.055,0.395 -0.178,0.676 -0.369,0.845c-0.192,0.167 -0.474,0.252 -0.845,0.252c-0.315,0 -0.639,-0.047 -0.969,-0.139l0,0.611c0.321,0.073 0.637,0.11 0.944,0.11c0.528,0 0.934,-0.136 1.22,-0.408c0.285,-0.272 0.461,-0.696 0.527,-1.271l0.986,0c0.301,0 0.542,-0.039 0.723,-0.117c0.181,-0.079 0.34,-0.214 0.477,-0.405c0.358,0.391 0.821,0.586 1.388,0.586c0.436,0 0.775,-0.122 1.017,-0.366c0.243,-0.243 0.364,-0.585 0.364,-1.022c0,-0.448 -0.128,-0.821 -0.383,-1.121" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,301.943959,105.679048)"><path d="M0,-4.125c-0.556,0 -1.035,0.201 -1.436,0.603c-0.402,0.401 -0.603,0.88 -0.603,1.452c0,0.571 0.201,1.065 0.603,1.468c0.401,0.401 0.88,0.602 1.436,0.602l0,-0.016c0.556,0 1.035,-0.2 1.437,-0.602c0.401,-0.402 0.603,-0.881 0.603,-1.452c0,-0.572 -0.202,-1.051 -0.603,-1.452c-0.402,-0.402 -0.881,-0.603 -1.437,-0.603" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,337.794102,63.452659)"><path d="M0,13.889c-0.34,0.371 -0.803,0.556 -1.406,0.556l0.031,-0.016c-0.572,0 -1.035,-0.185 -1.375,-0.556c-0.34,-0.37 -0.494,-0.803 -0.479,-1.313c0,-0.509 0.155,-0.942 0.479,-1.298c0.324,-0.355 0.773,-0.54 1.36,-0.54c0.587,0 1.035,0.185 1.359,0.54c0.324,0.356 0.495,0.789 0.51,1.298c0.015,0.51 -0.139,0.958 -0.479,1.329m-50.378,-3.198l-14.351,0l3.089,-3.09c0.417,-0.417 0.927,-0.633 1.53,-0.633l7.909,0c0.603,0 1.051,0.185 1.36,0.556c0.309,0.371 0.463,0.819 0.463,1.344l0,1.823Zm58.438,-1.869c-0,0.494 -0.17,0.926 -0.51,1.297c-0.34,0.371 -0.803,0.557 -1.375,0.557l-2.21,0c-0.357,-1.105 -0.988,-1.997 -1.895,-2.673c-0.912,-0.68 -2.055,-1.02 -3.429,-1.02c-1.375,0 -2.518,0.356 -3.43,1.051c-0.912,0.695 -1.545,1.591 -1.9,2.688l-3.411,0l0,-0.031l-0.402,0c-0.571,0 -1.034,-0.186 -1.374,-0.556c-0.34,-0.371 -0.51,-0.803 -0.51,-1.298l0,-1.869l-3.739,0l0,1.869c0,0.495 -0.17,0.927 -0.509,1.298c-0.34,0.37 -0.804,0.556 -1.376,0.556l-5.926,0l0,-0.031l-0.278,0.031l0,-4.774l-3.723,0l0,4.774l-3.739,0l0,-3.723l-3.754,0l0,3.723l-3.739,0l0,-3.723l-3.723,0l0,3.723l-3.732,0l0,-1.854c0,-1.514 -0.494,-2.827 -1.467,-3.939c-0.973,-1.113 -2.348,-1.669 -4.11,-1.669l-7.631,0c-1.993,0 -3.553,0.649 -4.666,1.947l-2.889,3.429l0,-12.868l-3.754,0l0,18.692l24.517,0l0,-0.03l21.894,0l0,0.03l6.72,0c1.499,0 2.75,-0.432 3.755,-1.298c0.939,0.811 2.098,1.236 3.47,1.288c0.042,0.003 0.082,0.01 0.125,0.01l3.955,0c0.356,1.113 0.989,2.009 1.9,2.704c0.912,0.695 2.055,1.035 3.43,1.035l0.016,0c1.374,0 2.517,-0.34 3.429,-1.035c0.912,-0.695 1.545,-1.591 1.9,-2.704l2.19,0c1.776,0 3.151,-0.556 4.14,-1.668c0.989,-1.113 1.483,-2.425 1.483,-3.939l0,-13.101l-3.723,0l0,13.101Z" style="fill:currentColor;fill-rule:nonzero;"/></g><g transform="matrix(2.030652,0,0,2.030652,-281.196499,-274.130821)"><rect x="320.343" y="161.98" width="3.754" height="18.693" style="fill:currentColor;"/></g></g></g></svg>
+        </div>
+        <p class="foot-note">تقرير شهري لأعمال تحسين محركات البحث (SEO) الخاصة بموقع المبسط لتوريد مواد البناء — almabsat.com</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h5>التقرير</h5>
+          <a href="#works">الأعمال المنفذة</a>
+          <a href="#performance">أداء الموقع</a>
+          <a href="#google">النتائج من جوجل</a>
+          <a href="#strategy">خطة الشهر القادم</a>
+        </div>
+        <div class="foot-col">
+          <h5>الموقع محل التقرير</h5>
+          <a href="https://almabsat.com/ar/" target="_blank" rel="noopener">almabsat.com</a>
+          <span>شريكك في توريد مواد البناء</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 المبسط — جميع الحقوق محفوظة.</span>
+      <span>تقرير يونيو 2026 · تم الإعداد لموقع المبسط</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ---------- scroll reveal ----------
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // ---------- archiving bar chart ----------
+  // Relative shape reflecting the observed growth curve (30/3 -> today): flat, then gradual rise, then a step to ~85, then a step to 116 and hold.
+  const archData = [0,0,0,0,0,0,0,0,3,5,6,8,10,13,16,20,60,84,85,85,85,85,88,116,116,116,116,116,116,116];
+  const maxV = Math.max(...archData);
+  const barsEl = document.getElementById('archBars');
+  archData.forEach(v=>{
+    const d = document.createElement('div');
+    d.className='b';
+    d.style.height = Math.max(3,(v/maxV*100)) + '%';
+    barsEl.appendChild(d);
+  });
+  const io2 = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ barsEl.classList.add('in'); io2.unobserve(e.target);} });
+  },{threshold:.3});
+  io2.observe(barsEl);
+
+  // ---------- keyword impressions list ----------
+  const keywords = [
+    ["مبسط", 467],
+    ["types of sand", 450],
+    ["مبسط مواد بناء", 323],
+    ["what is gravel", 257],
+    ["fine sand", 245],
+    ["finishing cement", 218],
+    ["اسمنت ابيض", 184],
+    ["بحص", 166],
+    ["البحص لمشاريع البناء", 140],
+    ["اقرب مبسط من موقعي", 132],
+    ["sand types", 105],
+    ["sand for construction", 98],
+  ];
+  const kwMax = Math.max(...keywords.map(k=>k[1]));
+  const kwList = document.getElementById('kwList');
+  keywords.forEach(([name,val])=>{
+    const row = document.createElement('div');
+    row.className='kw-row';
+    row.innerHTML = `<div class="kw-name">${name}</div>
+      <div class="kw-bar-track"><div class="kw-bar-fill" data-w="${(val/kwMax*100)}"></div></div>
+      <div class="kw-val num">${val.toLocaleString('en-US')}</div>`;
+    kwList.appendChild(row);
+  });
+  const io3 = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        document.querySelectorAll('.kw-bar-fill').forEach(el=> el.style.width = el.dataset.w + '%');
+        io3.unobserve(e.target);
+      }
+    });
+  },{threshold:.15});
+  io3.observe(kwList);
+
+  // ---------- rank gauges ----------
+  const ranks = [
+    ["مبسط لتوريد مواد بناء", 3],
+    ["بحص زيرو", 6],
+    ["الفرق بين البحص والزلط", 1],
+    ["أنواع الخرسانة في السعودية", 9],
+    ["أنواع الرمل المستخدم في الخرسانة", 8],
+    ["مقاسات البلك الاسمنتي في السعودية", 3],
+  ];
+  const SCALE = 10; // gauge represents position out of top-10
+  const R = 52, C = 2*Math.PI*R;
+  const grid = document.getElementById('rankGrid');
+  ranks.forEach(([name,pos])=>{
+    const frac = Math.max(0, (SCALE-pos)/SCALE); // closer to 1 = better
+    const dash = frac*C;
+    const good = pos<=3;
+    const el = document.createElement('div');
+    el.className='rank-card reveal';
+    el.innerHTML = `
+      <div class="kw">${name}</div>
+      <div class="gauge">
+        <svg width="128" height="128" viewBox="0 0 128 128">
+          <circle cx="64" cy="64" r="${R}" fill="none" stroke="#e8ecf5" stroke-width="10"/>
+          <circle cx="64" cy="64" r="${R}" fill="none" stroke="${good?'#c4965a':'#415faa'}" stroke-width="10"
+            stroke-linecap="round" stroke-dasharray="${dash} ${C}"/>
+        </svg>
+        <div class="center">
+          <div class="num">#${pos}</div>
+          <div class="hash">الترتيب</div>
+        </div>
+      </div>
+      <span class="rank-badge ${good?'top':'mid'}">${good?'ضمن أفضل 3 نتائج':'ضمن أفضل 10 نتائج'}</span>
+    `;
+    grid.appendChild(el);
+    io.observe(el.querySelector('.kw') ? el : el);
+  });
+  document.querySelectorAll('#rankGrid .rank-card').forEach(el=>{ el.classList.add('reveal'); io.observe(el); });
+</script>
+
+</body>
+</html>
